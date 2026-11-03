@@ -1,6 +1,6 @@
 cask "coredence" do
-  version "2.1.7"
-  sha256 "58144c9cdffb96ff58a5ce2972778e6c4e261ca266e7ebe535f7a33e00158273"
+  version "2.1.8"
+  sha256 "48a6a4cc986fd58c8db67a6636e986485590b1f85db4c916c4ca2b9d056f6aa8"
 
   url "https://github.com/coredence/coredence/releases/download/v#{version}/Coredence-#{version}.dmg"
   name "Coredence"
